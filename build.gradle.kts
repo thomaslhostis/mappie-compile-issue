@@ -1,6 +1,6 @@
 plugins {
-    kotlin("jvm") version "2.2.0"
-    id("tech.mappie.plugin") version "2.2.0-1.4.1"
+    kotlin("jvm") version "2.3.10"
+    id("tech.mappie.plugin") version "2.3.10-2.3.1"
 }
 
 group = "com.thomaslhostis.mappiecompileissue"
